@@ -1,0 +1,57 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+.build-benchmark/
+
+# Xcode
+DerivedData/
+build/
+build-device/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+*.xcresult
+*.xcarchive
+*.dSYM
+*.dSYM.zip
+*.ipa
+*.trace
+
+# Coverage and profiling
+*.profraw
+*.profdata
+*.xccovarchive
+
+# macOS
+.DS_Store
+.AppleDouble
+._*
+
+# Local editor/agent settings and secrets
+.claude/settings.local.json
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+
+# Generated Core ML output (the source .mlpackage is committed)
+*.mlmodelc/
+
+# Local harness output
+*.harness.txt
+# Scripts/corpus.sh artifacts are regenerated on every run.
+.corpus/
+
+# Private recitation corpora and captured audio. These may contain biometric
+# voice data or recordings without redistribution permission.
+Example/TestAudio/
+PrivateCorpus/
+*.mp3
+*.m4a
+*.wav
+*.caf

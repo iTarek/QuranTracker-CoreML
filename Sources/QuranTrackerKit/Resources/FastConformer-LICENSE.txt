@@ -1,0 +1,108 @@
+Quran-Lab No-Profit License
+Version 1.0 (NPL-1.0)
+
+Copyright (c) 2026 Muno459 / Quran-Lab
+
+This model, including its weights, configuration, tokenizer, code, and any
+file distributed alongside it (the "Model"), is made available under the
+following terms. By downloading, using, running, copying, or adapting the
+Model, you agree to these terms. If you do not agree, you may not use the
+Model.
+
+1. DEFINITIONS
+
+   "You" means the individual or entity exercising rights under this License.
+
+   "Derivative" means any work based on the Model, including any fine-tune,
+   further training, quantization, distillation, pruning, format conversion,
+   or re-export, and any model, file, or artifact produced from the Model or
+   from another Derivative.
+
+   "Profit" means any financial gain, revenue, or benefit obtained in
+   connection with the Model or a Derivative, whether direct or indirect. This
+   includes sale, licensing for a fee, paid products or features, paid
+   subscriptions, advertising revenue, and use as part of, or in support of,
+   any revenue-generating product, service, or operation.
+
+   "Hosted Service" means making the Model or a Derivative available to other
+   people over a network, for example through an API, a web application, or an
+   inference endpoint.
+
+   "Local Use" means running the Model or a Derivative for yourself, on your
+   own device or infrastructure, without making it available to other people
+   over a network.
+
+   "Cost Recovery" means charging the users of a Hosted Service no more than
+   the actual, documented, strictly necessary direct costs of operating that
+   service for those users, such as compute, storage, and bandwidth. Cost
+   Recovery does not include any margin, markup, profit, salaries beyond
+   direct operation, or overhead unrelated to running the service, and never
+   includes any amount that yields Profit.
+
+2. GRANT
+
+   Subject to the conditions below, You are granted a worldwide, royalty-free,
+   non-exclusive, non-transferable license to use, run, copy, and create
+   Derivatives of the Model, solely for non-profit purposes.
+
+3. NO PROFIT
+
+   You may not use the Model or any Derivative to obtain Profit. No sale, no
+   paid product or feature, no paid subscription, no advertising monetization,
+   and no use as part of or in support of any revenue-generating product,
+   service, or operation is permitted.
+
+4. LOCAL USE MUST BE FREE
+
+   Local Use must be free of charge. No money may change hands in connection
+   with Local Use of the Model or a Derivative.
+
+5. HOSTED SERVICE: COST RECOVERY ONLY
+
+   You may operate the Model or a Derivative as a Hosted Service only on a
+   Cost Recovery basis. You may recover from users no more than Cost Recovery
+   as defined above, and never any amount that yields Profit. On reasonable
+   request, You must be able to demonstrate that the amounts charged do not
+   exceed Cost Recovery.
+
+6. ATTRIBUTION
+
+   You must retain all copyright and license notices. You must credit
+   "Muno459 / Quran-Lab, fastconformer-quran" in any distribution of the
+   Model or a Derivative and in any Hosted Service built on the Model or a
+   Derivative.
+
+7. SHARE-ALIKE
+
+   You must distribute and make available every Derivative under this same
+   License, Version 1.0, with no additional or different terms. You may not
+   sublicense the Model or a Derivative under any other license, and You may
+   not relicense a Derivative to remove or weaken these terms.
+
+8. UPSTREAM COMPONENTS
+
+   This Model builds on upstream components (including NVIDIA FastConformer
+   and the upstream Muno459/fastconformer-quran model) that were released
+   under the Apache License 2.0. Those upstream components retain their own
+   Apache License 2.0 terms for their original portions. This License governs
+   the Model as distributed in this repository. Nothing here purports to
+   revoke any rights granted by the upstream Apache License 2.0 for the
+   original upstream material.
+
+9. TERMINATION
+
+   Any use that breaches these terms immediately and automatically ends the
+   rights granted to You under this License.
+
+10. NO WARRANTY
+
+   The Model is provided "as is", without warranty of any kind, express or
+   implied, including but not limited to the warranties of merchantability,
+   fitness for a particular purpose, and noninfringement. In no event shall
+   the authors or copyright holders be liable for any claim, damages, or other
+   liability arising from or in connection with the Model or its use.
+
+11. NOT LEGAL ADVICE
+
+   This License text sets out the author's terms of use for the Model. It is
+   not, and does not constitute, legal advice.

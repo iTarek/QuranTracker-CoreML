@@ -1,0 +1,16 @@
+# Git LFS — this repo carries a ~203 MB Core ML weight file. Run `git lfs install`
+# ONCE before the first clone/commit, or these files land as broken pointers.
+#
+#   fastconformer-quran-streaming.mlpackage/.../weights/weight.bin
+#
+# Anyone cloning this package (including CI) needs git-lfs installed.
+
+# Normalize source and documentation files in the future repository.
+* text=auto
+*.swift     text eol=lf
+*.md        text eol=lf
+*.json      text eol=lf
+*.sh        text eol=lf
+*.pbxproj   text eol=lf
+
+**/weights/*.bin filter=lfs diff=lfs merge=lfs -text
